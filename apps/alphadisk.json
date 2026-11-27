@@ -11,8 +11,44 @@
     "scripts/release.mjs",
     "--misma"
   ],
-  "latest": "0.2.0",
+  "latest": "0.2.1",
   "versions": [
+    {
+      "version": "0.2.1",
+      "tag": "v0.2.1",
+      "commit": "11329888971bb1006bc6ec5102de678bcde1c0b1",
+      "date": "2026-11-27T13:28:03Z",
+      "publishedFrom": "windows",
+      "changes": [
+        {
+          "es": "Diseño y plan de la 0.2.1"
+        },
+        {
+          "es": "Pestañas sin números"
+        },
+        {
+          "es": "Discos en grande en Buscar"
+        },
+        {
+          "es": "Top 100 al abrir Buscar"
+        },
+        {
+          "es": "Comando treemap para el Mapa"
+        },
+        {
+          "es": "Pestaña Mapa"
+        },
+        {
+          "es": "Chequeo de versión nueva al arrancar"
+        },
+        {
+          "es": "Documentación y capturas de la 0.2.1"
+        },
+        {
+          "es": "Arreglos de la revisión de la 0.2.1"
+        }
+      ]
+    },
     {
       "version": "0.2.0",
       "tag": "v0.2.0",
