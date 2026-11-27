@@ -9,6 +9,7 @@
 // time (locks/<id>.lock). Never retries by itself.
 import fs from "node:fs";
 import path from "node:path";
+import { appConf } from "../lib/app-conf.mjs";
 import { git, run, tryGit } from "../lib/git.mjs";
 import { readFicha } from "../lib/ficha.mjs";
 import { homeDir, readConfig } from "../lib/home.mjs";
@@ -65,9 +66,9 @@ function work() {
     step("failed", { reason: "merge", finishedAt: now() });
     return;
   }
-  const conf = JSON.parse(fs.readFileSync(path.join(repo, "src-tauri", "tauri.conf.json"), "utf8"));
+  const conf = appConf(repo);
   if (conf.version !== version) {
-    note(`tauri.conf.json dice ${conf.version}, se esperaba ${version}`);
+    note(`${conf.file} dice ${conf.version}, se esperaba ${version}`);
     step("failed", { reason: "version-mismatch", finishedAt: now() });
     return;
   }

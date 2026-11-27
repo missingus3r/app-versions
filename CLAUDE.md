@@ -61,7 +61,8 @@ Las apps son las fichas de `apps/*.json`: el `repo` de GitHub, las `platforms` e
 
 ### 3. Comprobar
 
-Para cada app, con la versión de `<app>/src-tauri/tauri.conf.json`:
+Para cada app, con la versión de `<app>/src-tauri/tauri.conf.json` (en las apps Electron, que no tienen
+`src-tauri`, la de `<app>/package.json`):
 
 ```bash
 node bin/check.mjs <id> --current <esa versión>
@@ -94,5 +95,7 @@ Al final, decirle al autor qué apps quedaron listas, dónde está cada clon y c
 - Node 22 sin dependencias. Tests: `npm test` (`node --test`). Simulan dos PCs con repos de mentira.
 - `bin/setup.mjs`: registra el clon. `bin/check.mjs`: chequeo al abrir. `bin/update.mjs`: actualización (tag exacto y
   `rebuild`). `bin/publish.mjs`: `--preflight`, publicar, `--seed`.
+- `lib/app-conf.mjs`: nombre, versión y plataformas de cada app. Las Tauri los tienen en `src-tauri/tauri.conf.json`;
+  las Electron (AlphaHouse), en `package.json`, que puede acotar las plataformas con `"appVersions": { "platforms": […] }`.
 - Carpeta de cada PC: `config.json`, `status/<id>.json` (lo único que leen las apps), `logs/` (un registro por
   actualización) y `locks/`. `APP_VERSIONS_HOME` la reemplaza para pruebas.

@@ -10,6 +10,7 @@
 // Never pushes more than `main` and the one tag, by name (repos keep private local tags).
 import fs from "node:fs";
 import path from "node:path";
+import { appConf } from "../lib/app-conf.mjs";
 import { git, tryGit } from "../lib/git.mjs";
 import { addVersion, defaultsFromRepo, newEntry, readFicha, writeFicha } from "../lib/ficha.mjs";
 import { currentPlatform, homeDir, readConfig } from "../lib/home.mjs";
@@ -77,8 +78,8 @@ function pushVersions(label) {
   console.log(`Repo de versiones: ${label} publicada.`);
 }
 
-/** Version in the app's tauri.conf.json. */
-const confVersion = () => JSON.parse(fs.readFileSync(path.join(repo, "src-tauri", "tauri.conf.json"), "utf8")).version;
+/** Version in the app's tauri.conf.json (or package.json for apps without Tauri). */
+const confVersion = () => appConf(repo).version;
 
 function preflight(version) {
   const tag = `v${version}`;
@@ -147,7 +148,7 @@ if (flag("--preflight")) {
   preflight(version);
 } else if (flag("--seed")) {
   const version = confVersion();
-  if (!tryGit(repo, ["rev-parse", "-q", "--verify", `refs/tags/v${version}`]).ok) stop(`No existe el tag v${version} (la versión de tauri.conf.json).`);
+  if (!tryGit(repo, ["rev-parse", "-q", "--verify", `refs/tags/v${version}`]).ok) stop(`No existe el tag v${version} (la versión de ${appConf(repo).file}).`);
   writeVersion(version);
 } else {
   const version = value("--version");
