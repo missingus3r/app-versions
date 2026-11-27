@@ -1,0 +1,4 @@
+node_modules/
+.superpowers/
+# Design notes stay local (they describe a personal setup).
+docs/

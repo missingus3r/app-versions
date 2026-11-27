@@ -1,0 +1,8 @@
+{
+  "name": "app-versions",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  }
+}
