@@ -23,3 +23,6 @@ scripts that keep them in sync between computers:
    registers where its code lives; from then on it updates itself when opened.
 
 Needs Node 22 and git. Each app also needs what it needs to build (Rust, its system libraries).
+
+An assistant (Claude Code) can do all of this by itself: the same steps, with the checks after each one
+and when to stop and ask, are in [CLAUDE.md](CLAUDE.md) (in Spanish).

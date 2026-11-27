@@ -17,6 +17,8 @@ test("the README lists every app sorted by name, with setup steps", () => {
   assert.ok(md.indexOf("| AlphaDisk |") < md.indexOf("| AlphaTerm |"));
   assert.match(md, /## Setup on a new computer/);
   assert.match(md, /node bin\/setup\.mjs/);
+  // An assistant on the new computer finds the same steps, spelled out for it, in CLAUDE.md.
+  assert.match(md, /\[CLAUDE\.md\]\(CLAUDE\.md\)/);
 });
 
 test("an app without a public repo URL shows a dash", () => {
