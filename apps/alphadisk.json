@@ -11,8 +11,20 @@
     "scripts/release.mjs",
     "--misma"
   ],
-  "latest": "0.2.1",
+  "latest": "0.2.2",
   "versions": [
+    {
+      "version": "0.2.2",
+      "tag": "v0.2.2",
+      "commit": "41d4fd8225e84667606107d462de8bd13f191fa1",
+      "date": "2026-11-27T14:35:22Z",
+      "publishedFrom": "windows",
+      "changes": [
+        {
+          "es": "Mismo encabezado en todas las pestañas, con las cifras de cada disco lado a lado"
+        }
+      ]
+    },
     {
       "version": "0.2.1",
       "tag": "v0.2.1",
