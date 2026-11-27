@@ -11,8 +11,22 @@
     "scripts/release.mjs",
     "--misma"
   ],
-  "latest": "0.8.3",
+  "latest": "0.8.4",
   "versions": [
+    {
+      "version": "0.8.4",
+      "tag": "v0.8.4",
+      "commit": "32089fb4b15e94eb6145c38c34fa2fbe6c97505a",
+      "date": "2026-11-27T03:57:58Z",
+      "publishedFrom": "windows",
+      "changes": [
+        {
+          "es": "Aviso de actualización como cartel flotante sobre el pie",
+          "en": "Update notice as a floating card above the footer",
+          "pt": "Aviso de atualização como cartão flutuante sobre o rodapé"
+        }
+      ]
+    },
     {
       "version": "0.8.3",
       "tag": "v0.8.3",
