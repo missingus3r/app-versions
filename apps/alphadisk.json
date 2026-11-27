@@ -1,0 +1,101 @@
+{
+  "id": "alphadisk",
+  "name": "AlphaDisk",
+  "repo": "https://github.com/missingus3r/AlphaDisk",
+  "platforms": [
+    "windows",
+    "linux"
+  ],
+  "rebuild": [
+    "node",
+    "scripts/release.mjs",
+    "--misma"
+  ],
+  "latest": "0.2.0",
+  "versions": [
+    {
+      "version": "0.2.0",
+      "tag": "v0.2.0",
+      "commit": "cccf4b57e53f439655f4c3d549bd710bf1974888",
+      "date": "2026-11-27T03:35:06Z",
+      "publishedFrom": "windows",
+      "changes": [
+        {
+          "es": "Número de versión en la esquina inferior derecha"
+        },
+        {
+          "es": "README: la cifra de búsqueda es de un índice sintético"
+        },
+        {
+          "es": "Diseño de la 0.2: índice más chico y cuatro arreglos"
+        },
+        {
+          "es": "Plan de la 0.2"
+        },
+        {
+          "es": "Medidas de la 0.2: sintético realista y test vivo"
+        },
+        {
+          "es": "Línea de base de la 0.2 en C:"
+        },
+        {
+          "es": "Fechas y tamaño asignado en u32, en unidades del volumen"
+        },
+        {
+          "es": "Hijos por ordinal de carpeta"
+        },
+        {
+          "es": "Totales por carpeta compactos"
+        },
+        {
+          "es": "Minúsculas al vuelo; copia solo para nombres no ASCII"
+        },
+        {
+          "es": "Búsqueda: comparación sin pasar a minúsculas"
+        },
+        {
+          "es": "Ordinal de carpeta por rango sobre un vector de bits"
+        },
+        {
+          "es": "Tamaño en u32 con mapa para archivos de 4 GiB o más"
+        },
+        {
+          "es": "Términos con barra sin armar rutas"
+        },
+        {
+          "es": "Modo lento: tamaño real de dispersos, comprimidos y marcadores de la nube"
+        },
+        {
+          "es": "Unidades elegidas que faltan: se vuelven a mirar cada 60 s"
+        },
+        {
+          "es": "Compactación del índice con la ventana quieta"
+        },
+        {
+          "es": "Test vivo: metas de la 0.2 (70 B por entrada, búsqueda contra la 0.1)"
+        },
+        {
+          "es": "Tests de la 0.2: arreglos al correrlos"
+        },
+        {
+          "es": "Totales de carpeta sin el asignado repetido; orden de búsqueda más liviano"
+        },
+        {
+          "es": "Búsqueda: tamaño de carpeta directo y desempate por los primeros 8 bytes"
+        },
+        {
+          "es": "Documentación de la 0.2"
+        },
+        {
+          "es": "Capturas de la 0.2.0"
+        },
+        {
+          "es": "Verificación de la 0.2.0 instalada"
+        },
+        {
+          "es": "Soporte para Linux: volúmenes montados, recorrido con inotify, GIO y Apps de apt, snap y flatpak"
+        }
+      ]
+    }
+  ]
+}
