@@ -1,0 +1,31 @@
+{
+  "id": "alphahouse",
+  "name": "AlphaHouse",
+  "repo": "https://github.com/missingus3r/AlphaHouse",
+  "platforms": [
+    "windows"
+  ],
+  "rebuild": [
+    "node",
+    "scripts/release.mjs",
+    "--misma"
+  ],
+  "latest": "0.2.0",
+  "versions": [
+    {
+      "version": "0.2.0",
+      "tag": "v0.2.0",
+      "commit": "e5bf1f46d3b360ff9ae24e2774d1be687536a620",
+      "date": "2026-11-27T21:04:38Z",
+      "publishedFrom": "windows",
+      "changes": [
+        {
+          "es": "Montevideo de la plata: app funcionando en Windows"
+        },
+        {
+          "es": "AlphaHouse: barrios marcados editables, páginas extra y versiones"
+        }
+      ]
+    }
+  ]
+}
