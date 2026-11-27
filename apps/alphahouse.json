@@ -10,8 +10,20 @@
     "scripts/release.mjs",
     "--misma"
   ],
-  "latest": "0.2.0",
+  "latest": "0.2.1",
   "versions": [
+    {
+      "version": "0.2.1",
+      "tag": "v0.2.1",
+      "commit": "b564632a453f3ceef380e3efede960988d9626a7",
+      "date": "2026-11-27T21:07:10Z",
+      "publishedFrom": "windows",
+      "changes": [
+        {
+          "es": "Carpeta con su grafía real y versión en el título de la ventana"
+        }
+      ]
+    },
     {
       "version": "0.2.0",
       "tag": "v0.2.0",
