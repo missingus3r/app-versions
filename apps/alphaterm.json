@@ -1,0 +1,46 @@
+{
+  "id": "alphaterm",
+  "name": "AlphaTerm",
+  "repo": "https://github.com/missingus3r/AlphaTerm",
+  "platforms": [
+    "windows",
+    "linux"
+  ],
+  "rebuild": [
+    "node",
+    "scripts/release.mjs",
+    "--misma"
+  ],
+  "latest": "0.8.3",
+  "versions": [
+    {
+      "version": "0.8.3",
+      "tag": "v0.8.3",
+      "commit": "178ffcd3b4174d27e7c37bc29e9dbb2a08f21267",
+      "date": "2026-11-27T03:40:10Z",
+      "publishedFrom": "windows",
+      "changes": [
+        {
+          "es": "Publicar las versiones en el repo de versiones",
+          "en": "Publish versions to the versions repo",
+          "pt": "Publicar as versões no repositório de versões"
+        },
+        {
+          "es": "Chequeo de versión nueva al arrancar",
+          "en": "Check for a new version on startup",
+          "pt": "Verificação de versão nova ao iniciar"
+        },
+        {
+          "es": "Aviso de actualización en el pie",
+          "en": "Update notice in the footer",
+          "pt": "Aviso de atualização no rodapé"
+        },
+        {
+          "es": "La versión de desarrollo no dispara actualizaciones",
+          "en": "The development build doesn't trigger updates",
+          "pt": "A versão de desenvolvimento não dispara atualizações"
+        }
+      ]
+    }
+  ]
+}
