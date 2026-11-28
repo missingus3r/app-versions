@@ -10,8 +10,20 @@
     "scripts/release.mjs",
     "--misma"
   ],
-  "latest": "0.2.1",
+  "latest": "0.3.0",
   "versions": [
+    {
+      "version": "0.3.0",
+      "tag": "v0.3.0",
+      "commit": "301db498a796b161da061b38d128455989b27d1b",
+      "date": "2026-11-28T15:07:03Z",
+      "publishedFrom": "windows",
+      "changes": [
+        {
+          "es": "Revisión de publicaciones, ícono de un color y Cavas de La Tahona"
+        }
+      ]
+    },
     {
       "version": "0.2.1",
       "tag": "v0.2.1",
