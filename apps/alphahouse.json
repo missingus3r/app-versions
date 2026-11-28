@@ -10,8 +10,47 @@
     "scripts/release.mjs",
     "--misma"
   ],
-  "latest": "0.3.0",
+  "latest": "0.4.0",
   "versions": [
+    {
+      "version": "0.4.0",
+      "tag": "v0.4.0",
+      "commit": "1f9b110efb159359d1899a40d11d24c1a4bb46b1",
+      "date": "2026-11-28T19:30:59Z",
+      "publishedFrom": "windows",
+      "changes": [
+        {
+          "es": "Acceso directo: ícono con huella para esquivar la caché de Windows"
+        },
+        {
+          "es": "Diseño y plan: cinco niveles con índice y selector venta/alquiler"
+        },
+        {
+          "es": "Niveles 1 a 5 y nivel efectivo con los cambios del usuario"
+        },
+        {
+          "es": "Índice de los 63 barrios con la clasificación del IEEM"
+        },
+        {
+          "es": "Pedidos con todo tipo de ofertas y filtro de pines por operación"
+        },
+        {
+          "es": "Cinco niveles en el mapa y cambio de nivel desde la ficha"
+        },
+        {
+          "es": "Selector Venta, Alquiler o Ambos: pedidos y pines"
+        },
+        {
+          "es": "Pendientes: niveles y operación"
+        },
+        {
+          "es": "Arreglos de la revisión: avisos y filtro con el selector, barra angosta"
+        },
+        {
+          "es": "Menores de la revisión: marcas sin nivel, aviso con cierre y flechas"
+        }
+      ]
+    },
     {
       "version": "0.3.0",
       "tag": "v0.3.0",
