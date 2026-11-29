@@ -10,8 +10,56 @@
     "scripts/release.mjs",
     "--misma"
   ],
-  "latest": "0.4.0",
+  "latest": "0.5.0",
   "versions": [
+    {
+      "version": "0.5.0",
+      "tag": "v0.5.0",
+      "commit": "24f032240a5ebc27a68cb469be60fd19d3cc20b9",
+      "date": "2026-11-29T23:34:22Z",
+      "publishedFrom": "windows",
+      "changes": [
+        {
+          "es": "Semiprivados de Montevideo, Carrasco Country y Las Higueritas"
+        },
+        {
+          "es": "Diseño y plan: barrido de avisos y agrupado en el mapa"
+        },
+        {
+          "es": "Descartados y escritura de pines con traba"
+        },
+        {
+          "es": "Lector de listados de InfoCasas: que entra y el pin de cada aviso"
+        },
+        {
+          "es": "Tabla de barrios de InfoCasas y en que zona entra cada aviso"
+        },
+        {
+          "es": "Barrido: recorre los listados, suma nuevos, registra precios y comprueba bajas"
+        },
+        {
+          "es": "Filtros de pines y agrupado segun el zoom"
+        },
+        {
+          "es": "Mapa: pines agrupados segun el zoom, filtros, descartados y Actualizar avisos"
+        },
+        {
+          "es": "Quitar, volver y Entendido se ven al instante"
+        },
+        {
+          "es": "Textos: barrido, descartados, filtros y pendientes"
+        },
+        {
+          "es": "Pendientes: Gallito sin comprobar"
+        },
+        {
+          "es": "Arreglos de la revision: avisos sin numero, descartados, bajas, proyectos y cierre"
+        },
+        {
+          "es": "Traba de pins.json: sacar una abandonada de a un proceso por vez"
+        }
+      ]
+    },
     {
       "version": "0.4.0",
       "tag": "v0.4.0",
