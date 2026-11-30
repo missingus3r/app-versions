@@ -11,7 +11,7 @@ scripts that keep them in sync between computers:
 | App | Latest | Date | Platforms | Repo |
 |---|---|---|---|---|
 | AlphaDisk | 0.2.2 | 2026-11-27 | Windows, Linux | [repo](https://github.com/missingus3r/AlphaDisk) |
-| AlphaHouse | 0.6.1 | 2026-11-30 | Windows | [repo](https://github.com/missingus3r/AlphaHouse) |
+| AlphaHouse | 0.6.2 | 2026-11-30 | Windows | [repo](https://github.com/missingus3r/AlphaHouse) |
 | AlphaTerm | 0.8.4 | 2026-11-27 | Windows, Linux | [repo](https://github.com/missingus3r/AlphaTerm) |
 
 ## Setup on a new computer
