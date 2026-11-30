@@ -10,8 +10,20 @@
     "scripts/release.mjs",
     "--misma"
   ],
-  "latest": "0.6.2",
+  "latest": "0.6.3",
   "versions": [
+    {
+      "version": "0.6.3",
+      "tag": "v0.6.3",
+      "commit": "80acb415d6fbcf7d4a56cf6682cdc9d7a3714cf8",
+      "date": "2026-11-30T22:34:24Z",
+      "publishedFrom": "windows",
+      "changes": [
+        {
+          "es": "Barra de precio en el mapa, con mínimo y máximo"
+        }
+      ]
+    },
     {
       "version": "0.6.2",
       "tag": "v0.6.2",
