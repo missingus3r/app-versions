@@ -10,8 +10,38 @@
     "scripts/release.mjs",
     "--misma"
   ],
-  "latest": "0.5.0",
+  "latest": "0.6.0",
   "versions": [
+    {
+      "version": "0.6.0",
+      "tag": "v0.6.0",
+      "commit": "09ff3ac95a19600f72ab70124fdce95badc14b52",
+      "date": "2026-11-30T02:01:01Z",
+      "publishedFrom": "windows",
+      "changes": [
+        {
+          "es": "Maldonado: regiones, claves, área y geocodificador"
+        },
+        {
+          "es": "Maldonado: contornos, privados, tabla de InfoCasas y niveles"
+        },
+        {
+          "es": "Mapa: selector Montevideo · Maldonado, fichas y barrido por región"
+        },
+        {
+          "es": "Textos: Maldonado costero"
+        },
+        {
+          "es": "Maldonado: puntos genéricos del portal, bajas por barrio y arreglos de la revisión"
+        },
+        {
+          "es": "Barrido: una página caída se reintenta y se saltea, sin perder el resto del listado"
+        },
+        {
+          "es": "Maldonado: cuánto tarda el barrido"
+        }
+      ]
+    },
     {
       "version": "0.5.0",
       "tag": "v0.5.0",
