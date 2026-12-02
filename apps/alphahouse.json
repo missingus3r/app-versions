@@ -10,8 +10,20 @@
     "scripts/release.mjs",
     "--misma"
   ],
-  "latest": "0.6.3",
+  "latest": "0.6.4",
   "versions": [
+    {
+      "version": "0.6.4",
+      "tag": "v0.6.4",
+      "commit": "a963f28b3c7809d54d75d6255a0210d50ff5eeee",
+      "date": "2026-12-02T17:04:20Z",
+      "publishedFrom": "windows",
+      "changes": [
+        {
+          "es": "Fotos en la ficha de cada pin"
+        }
+      ]
+    },
     {
       "version": "0.6.3",
       "tag": "v0.6.3",
