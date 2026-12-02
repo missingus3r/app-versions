@@ -10,8 +10,20 @@
     "scripts/release.mjs",
     "--misma"
   ],
-  "latest": "0.6.4",
+  "latest": "0.6.5",
   "versions": [
+    {
+      "version": "0.6.5",
+      "tag": "v0.6.5",
+      "commit": "c834170e09e601bb29bb71ad2e420764097caeee",
+      "date": "2026-12-02T18:57:40Z",
+      "publishedFrom": "windows",
+      "changes": [
+        {
+          "es": "Revisión: fotos aunque no decida y no insistir con un sitio que bloquea"
+        }
+      ]
+    },
     {
       "version": "0.6.4",
       "tag": "v0.6.4",
