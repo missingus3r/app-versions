@@ -10,8 +10,20 @@
     "scripts/release.mjs",
     "--misma"
   ],
-  "latest": "0.6.5",
+  "latest": "0.7.0",
   "versions": [
+    {
+      "version": "0.7.0",
+      "tag": "v0.7.0",
+      "commit": "8b56939b719f8e4acbebb86b2e5d0c871ea85d88",
+      "date": "2026-12-04T15:32:43Z",
+      "publishedFrom": "windows",
+      "changes": [
+        {
+          "es": "Grilla de publicaciones y filtro de bajaron/subieron"
+        }
+      ]
+    },
     {
       "version": "0.6.5",
       "tag": "v0.6.5",
