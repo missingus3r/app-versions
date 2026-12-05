@@ -11,8 +11,23 @@
     "scripts/release.mjs",
     "--misma"
   ],
-  "latest": "0.2.2",
+  "latest": "0.2.3",
   "versions": [
+    {
+      "version": "0.2.3",
+      "tag": "v0.2.3",
+      "commit": "26ffa80b901b7da7b1b9b209f6c99d98943abcdf",
+      "date": "2026-12-05T01:15:38Z",
+      "publishedFrom": "linux",
+      "changes": [
+        {
+          "es": "Instalar actualiza el anclado de la barra aunque tenga otro nombre"
+        },
+        {
+          "es": "Buscador a todo el ancho y los discos en una línea debajo de la grilla"
+        }
+      ]
+    },
     {
       "version": "0.2.2",
       "tag": "v0.2.2",
