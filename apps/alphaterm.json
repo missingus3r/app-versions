@@ -11,8 +11,37 @@
     "scripts/release.mjs",
     "--misma"
   ],
-  "latest": "0.8.4",
+  "latest": "0.8.5",
   "versions": [
+    {
+      "version": "0.8.5",
+      "tag": "v0.8.5",
+      "commit": "9b25d5670aea60f3de3484cd1ea17f579b1ccdfa",
+      "date": "2026-12-11T03:20:00Z",
+      "publishedFrom": "windows",
+      "changes": [
+        {
+          "es": "Remove personal name",
+          "en": "Remove personal name",
+          "pt": "Remove nome pessoal"
+        },
+        {
+          "es": "Pasa a SolidJS 2.0",
+          "en": "Moves to SolidJS 2.0",
+          "pt": "Passa para SolidJS 2.0"
+        },
+        {
+          "es": "El detalle de consumo del pie ya no queda cortado",
+          "en": "The footer's usage detail is no longer cut off",
+          "pt": "O detalhe de consumo do rodapé não fica mais cortado"
+        },
+        {
+          "es": "Novedades de Solid 2.0 en inglés y portugués",
+          "en": "Solid 2.0 notes in English and Portuguese",
+          "pt": "Novidades do Solid 2.0 em inglês e português"
+        }
+      ]
+    },
     {
       "version": "0.8.4",
       "tag": "v0.8.4",

@@ -13,7 +13,7 @@ scripts that keep them in sync between computers:
 | AlphaDisk | 0.2.4 | 2026-12-11 | Windows, Linux | [repo](https://github.com/missingus3r/AlphaDisk) |
 | AlphaHouse | 0.7.0 | 2026-12-04 | Windows | [repo](https://github.com/missingus3r/AlphaHouse) |
 | AlphaSavings | 0.5.2 | 2026-12-11 | Windows, Linux | [repo](https://github.com/missingus3r/alphasavings) |
-| AlphaTerm | 0.8.4 | 2026-11-27 | Windows, Linux | [repo](https://github.com/missingus3r/AlphaTerm) |
+| AlphaTerm | 0.8.5 | 2026-12-11 | Windows, Linux | [repo](https://github.com/missingus3r/AlphaTerm) |
 
 ## Setup on a new computer
 
