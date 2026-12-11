@@ -16,7 +16,7 @@
     {
       "version": "0.5.1",
       "tag": "v0.5.1",
-      "commit": "08a8356012828f6646361d21f91719660e8be194",
+      "commit": "f6cf059b0da2c3e2cdd0242f764a05d27b746e3a",
       "date": "2026-12-11T00:47:07Z",
       "publishedFrom": "windows",
       "changes": [
@@ -87,7 +87,7 @@
           "es": "VOO (S&P 500) entre las acciones a elegir"
         },
         {
-          "es": "Sin botón de VOO (Bruno prefiere escribir el símbolo)"
+          "es": "Sin botón de VOO (el dueño prefiere escribir el símbolo)"
         }
       ]
     }
