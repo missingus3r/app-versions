@@ -11,8 +11,20 @@
     "scripts/release.mjs",
     "--misma"
   ],
-  "latest": "0.2.3",
+  "latest": "0.2.4",
   "versions": [
+    {
+      "version": "0.2.4",
+      "tag": "v0.2.4",
+      "commit": "9544efd34a1dfdc1a06fbc3c20e48856267b7461",
+      "date": "2026-12-11T03:05:50Z",
+      "publishedFrom": "windows",
+      "changes": [
+        {
+          "es": "Pasa la interfaz a Solid 2.0"
+        }
+      ]
+    },
     {
       "version": "0.2.3",
       "tag": "v0.2.3",
