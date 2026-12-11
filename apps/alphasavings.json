@@ -11,8 +11,23 @@
     "scripts/release.mjs",
     "--misma"
   ],
-  "latest": "0.5.1",
+  "latest": "0.5.2",
   "versions": [
+    {
+      "version": "0.5.2",
+      "tag": "v0.5.2",
+      "commit": "7f7b0322859785712f340b9a3dba0a8567efb653",
+      "date": "2026-12-11T01:46:52Z",
+      "publishedFrom": "windows",
+      "changes": [
+        {
+          "es": "Pasa la interfaz a Solid 2"
+        },
+        {
+          "es": "Notas de Solid 2 en CLAUDE.md"
+        }
+      ]
+    },
     {
       "version": "0.5.1",
       "tag": "v0.5.1",
