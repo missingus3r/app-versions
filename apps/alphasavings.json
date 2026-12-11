@@ -1,0 +1,95 @@
+{
+  "id": "alphasavings",
+  "name": "AlphaSavings",
+  "repo": "https://github.com/missingus3r/alphasavings",
+  "platforms": [
+    "windows",
+    "linux"
+  ],
+  "rebuild": [
+    "node",
+    "scripts/release.mjs",
+    "--misma"
+  ],
+  "latest": "0.5.1",
+  "versions": [
+    {
+      "version": "0.5.1",
+      "tag": "v0.5.1",
+      "commit": "08a8356012828f6646361d21f91719660e8be194",
+      "date": "2026-12-11T00:47:07Z",
+      "publishedFrom": "windows",
+      "changes": [
+        {
+          "es": "AlphaSavings 0.1.0: ahorros, plazos fijos, inversiones y metas sincronizados con Mongo"
+        },
+        {
+          "es": "AlphaSavings 0.2.0: a la par del celular 0.6.1 (sin Mercados)"
+        },
+        {
+          "es": "AlphaSavings 0.2.1: pantalla de inicio moderna, con la clásica a un clic en Ajustes"
+        },
+        {
+          "es": "AlphaSavings 0.2.2: todo repartido entre fondo y metas, ganancia estimada en etiqueta e interés compuesto opcional"
+        },
+        {
+          "es": "Cálculos: transferencias fuera del reparto, cuentas cerradas, plazos vencidos, bancos agrupados, extender y cerrar"
+        },
+        {
+          "es": "Tienda: extender y cerrar plazos vencidos, cuentas cerradas aparte, bancos abiertos y «Después»"
+        },
+        {
+          "es": "Pregunta al vencer un plazo fijo: extender o cerrar, con aviso al abrir la app"
+        },
+        {
+          "es": "Lista de cuentas: tarjetas por banco, «Cerradas» plegada, interés ganado en etiqueta y detalle de cerradas de solo lectura"
+        },
+        {
+          "es": "AlphaSavings 0.3.0: plazo fijo vencido (extender o cerrar), cuentas cerradas y bancos agrupados"
+        },
+        {
+          "es": "Vencimientos: no resolver dos veces con datos viejos, preguntar después de la primera sync, metas al destino y solo cajas como destino"
+        },
+        {
+          "es": "Vencimientos: cierre todo o nada (put_many), vencimiento propuesto después de hoy, transferencias de solo lectura, un solo botón de decidir y vencidos calculados una vez"
+        },
+        {
+          "es": "Cuentas con color de fondo por tipo (caja azul, plazo fijo violeta, inversión rosa) y leyenda"
+        },
+        {
+          "es": "AlphaSavings 0.3.1: cuentas con color de fondo por tipo"
+        },
+        {
+          "es": "AlphaSavings 0.3.2: ordenar cuentas por banco (los bancos y, dentro de cada uno, sus cuentas)"
+        },
+        {
+          "es": "AlphaSavings 0.4.0: pestaña Gastos (gastos recurrentes), notas en las metas y foco del monto objetivo"
+        },
+        {
+          "es": "AlphaSavings 0.4.1: secciones de Gastos plegables y listas editables de tipos y tarjetas"
+        },
+        {
+          "es": "AlphaSavings 0.5.0: cuentas de acciones (como el celular 0.9/0.10) y bancos de una sola cuenta plegables"
+        },
+        {
+          "es": "Linux: AppImage y .deb (build-release.sh, workflow de GitHub Actions, README)"
+        },
+        {
+          "es": "Linux: sin dependencias del .deb repetidas (Tauri ya las agrega)"
+        },
+        {
+          "es": "Acciones sin botón «Actualizar valores» y sin «Valor hoy» para las que tienen símbolo (el celular las actualiza en vivo)"
+        },
+        {
+          "es": "Chequeo de versión nueva al arrancar (app-versions)"
+        },
+        {
+          "es": "VOO (S&P 500) entre las acciones a elegir"
+        },
+        {
+          "es": "Sin botón de VOO (Bruno prefiere escribir el símbolo)"
+        }
+      ]
+    }
+  ]
+}
