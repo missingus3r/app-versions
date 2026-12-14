@@ -11,8 +11,20 @@
     "scripts/release.mjs",
     "--misma"
   ],
-  "latest": "0.5.2",
+  "latest": "0.5.3",
   "versions": [
+    {
+      "version": "0.5.3",
+      "tag": "v0.5.3",
+      "commit": "99a6933b2f24b25c891df1cc54d92a8f61e72d8d",
+      "date": "2026-12-14T04:36:19Z",
+      "publishedFrom": "windows",
+      "changes": [
+        {
+          "es": "Notas de una línea con modal y formato; % de metas como el celular"
+        }
+      ]
+    },
     {
       "version": "0.5.2",
       "tag": "v0.5.2",
