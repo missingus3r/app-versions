@@ -11,8 +11,23 @@
     "scripts/release.mjs",
     "--misma"
   ],
-  "latest": "0.5.3",
+  "latest": "0.5.4",
   "versions": [
+    {
+      "version": "0.5.4",
+      "tag": "v0.5.4",
+      "commit": "6fdc83fd6d1514521f8d26206d96ff6fd436e0d0",
+      "date": "2026-12-19T19:16:44Z",
+      "publishedFrom": "windows",
+      "changes": [
+        {
+          "es": "Actualiza dependencias: Tauri 2.13.1 y vite 8.4.3"
+        },
+        {
+          "es": "Fecha de inicio del ahorro, editable en Ajustes y desde el inicio"
+        }
+      ]
+    },
     {
       "version": "0.5.3",
       "tag": "v0.5.3",
