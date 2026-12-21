@@ -11,8 +11,20 @@
     "scripts/release.mjs",
     "--misma"
   ],
-  "latest": "0.2.5",
+  "latest": "0.2.6",
   "versions": [
+    {
+      "version": "0.2.6",
+      "tag": "v0.2.6",
+      "commit": "7df6207c1b1bcaea6fd006709fa95613801cc932",
+      "date": "2026-12-21T14:50:37Z",
+      "publishedFrom": "windows",
+      "changes": [
+        {
+          "es": "Actualiza dependencias: Solid 2.0.6, vite 8.4.5 y TypeScript 7.1.2"
+        }
+      ]
+    },
     {
       "version": "0.2.5",
       "tag": "v0.2.5",
