@@ -11,8 +11,23 @@
     "scripts/release.mjs",
     "--misma"
   ],
-  "latest": "0.2.4",
+  "latest": "0.2.5",
   "versions": [
+    {
+      "version": "0.2.5",
+      "tag": "v0.2.5",
+      "commit": "0965ce3d53e925104c563a914f697aa3cc9e8816",
+      "date": "2026-12-21T14:24:45Z",
+      "publishedFrom": "windows",
+      "changes": [
+        {
+          "es": "Actualiza dependencias: Tauri 2.13.1, vite 8.4.3 y parches de seguridad"
+        },
+        {
+          "es": "Pie con versión y ventana de Novedades, como en AlphaTerm"
+        }
+      ]
+    },
     {
       "version": "0.2.4",
       "tag": "v0.2.4",
