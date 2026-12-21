@@ -11,8 +11,20 @@
     "scripts/release.mjs",
     "--misma"
   ],
-  "latest": "0.5.5",
+  "latest": "0.5.6",
   "versions": [
+    {
+      "version": "0.5.6",
+      "tag": "v0.5.6",
+      "commit": "edc58d4af34041e96d9384b5fbfa0ecff070aada",
+      "date": "2026-12-21T14:54:34Z",
+      "publishedFrom": "windows",
+      "changes": [
+        {
+          "es": "Actualiza dependencias: Solid 2.0.6 y vite 8.4.5"
+        }
+      ]
+    },
     {
       "version": "0.5.5",
       "tag": "v0.5.5",
