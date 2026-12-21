@@ -11,8 +11,26 @@
     "scripts/release.mjs",
     "--misma"
   ],
-  "latest": "0.5.4",
+  "latest": "0.5.5",
   "versions": [
+    {
+      "version": "0.5.5",
+      "tag": "v0.5.5",
+      "commit": "0e1900d387befce3ba755c9d2b99aed4634f578b",
+      "date": "2026-12-21T14:29:10Z",
+      "publishedFrom": "windows",
+      "changes": [
+        {
+          "es": "CLAUDE.md: el celular ya muestra la fecha de inicio"
+        },
+        {
+          "es": "Pie con versión y ventana de Novedades, como en AlphaTerm"
+        },
+        {
+          "es": "Instalador en Linux: crea también el acceso directo en el escritorio"
+        }
+      ]
+    },
     {
       "version": "0.5.4",
       "tag": "v0.5.4",
