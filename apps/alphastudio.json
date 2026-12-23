@@ -1,0 +1,53 @@
+{
+  "id": "alphastudio",
+  "name": "AlphaStudio",
+  "repo": "https://github.com/missingus3r/AlphaStudio",
+  "platforms": [
+    "windows",
+    "linux"
+  ],
+  "rebuild": [
+    "node",
+    "scripts/release.mjs",
+    "--misma"
+  ],
+  "latest": "0.1.0",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "tag": "v0.1.0",
+      "commit": "676a0878601c6910961b7f158314815b994bf31f",
+      "date": "2026-12-23T21:17:58Z",
+      "publishedFrom": "windows",
+      "changes": [
+        {
+          "es": "Base del proyecto"
+        },
+        {
+          "es": "Proyectos con respaldos, importación de archivos y lógica del corte"
+        },
+        {
+          "es": "Exportación: imagen y sonido exactos, seis formatos"
+        },
+        {
+          "es": "Terminal integrada, carpeta de entrada para Claude y ventana"
+        },
+        {
+          "es": "Los colores exportados son los mismos que se ven en el visor"
+        },
+        {
+          "es": "Biblioteca, fichas, diálogos, mapa de relaciones y episodios"
+        },
+        {
+          "es": "Editor: línea de tiempo, transiciones, canales de audio con volumen y fundidos, exportar"
+        },
+        {
+          "es": "Guía de uso, capturas y miniaturas que no cortan las caras"
+        },
+        {
+          "es": "Los títulos mantienen su letra en la versión compilada"
+        }
+      ]
+    }
+  ]
+}
