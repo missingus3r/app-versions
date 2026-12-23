@@ -11,8 +11,20 @@
     "scripts/release.mjs",
     "--misma"
   ],
-  "latest": "0.1.0",
+  "latest": "0.2.0",
   "versions": [
+    {
+      "version": "0.2.0",
+      "tag": "v0.2.0",
+      "commit": "fd834304f4a32c78954adde0f119bb85a6b9eeb2",
+      "date": "2026-12-23T22:22:17Z",
+      "publishedFrom": "windows",
+      "changes": [
+        {
+          "es": "Voces, efectos y música con ElevenLabs, y lista de modelos para generar"
+        }
+      ]
+    },
     {
       "version": "0.1.0",
       "tag": "v0.1.0",
