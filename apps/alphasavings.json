@@ -11,8 +11,20 @@
     "scripts/release.mjs",
     "--misma"
   ],
-  "latest": "0.5.6",
+  "latest": "0.6.0",
   "versions": [
+    {
+      "version": "0.6.0",
+      "tag": "v0.6.0",
+      "commit": "1584bb3f12c65cdc3ad440a15eb26c492c5c202e",
+      "date": "2026-12-25T14:13:49Z",
+      "publishedFrom": "linux",
+      "changes": [
+        {
+          "es": "Reparto del saldo entre metas: secuencial o por %"
+        }
+      ]
+    },
     {
       "version": "0.5.6",
       "tag": "v0.5.6",
