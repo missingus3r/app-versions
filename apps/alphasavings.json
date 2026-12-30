@@ -11,8 +11,20 @@
     "scripts/release.mjs",
     "--misma"
   ],
-  "latest": "0.7.0",
+  "latest": "0.8.0",
   "versions": [
+    {
+      "version": "0.8.0",
+      "tag": "v0.8.0",
+      "commit": "1124d3017f7cfa0fc4df5a7e01cb9fbbd9a4134d",
+      "date": "2026-12-30T18:43:53Z",
+      "publishedFrom": "windows",
+      "changes": [
+        {
+          "es": "Resúmenes de las tarjetas: cuánto se pagó y cuánto quedó"
+        }
+      ]
+    },
     {
       "version": "0.7.0",
       "tag": "v0.7.0",
