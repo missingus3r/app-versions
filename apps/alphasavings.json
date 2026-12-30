@@ -11,8 +11,20 @@
     "scripts/release.mjs",
     "--misma"
   ],
-  "latest": "0.6.0",
+  "latest": "0.7.0",
   "versions": [
+    {
+      "version": "0.7.0",
+      "tag": "v0.7.0",
+      "commit": "1d5bc71034f34966b42a4e06e9ff1d4e9a2e2d0f",
+      "date": "2026-12-30T03:43:53Z",
+      "publishedFrom": "windows",
+      "changes": [
+        {
+          "es": "Pestaña Documentos: recibos, resúmenes de tarjeta, AFAP y comprobantes"
+        }
+      ]
+    },
     {
       "version": "0.6.0",
       "tag": "v0.6.0",
