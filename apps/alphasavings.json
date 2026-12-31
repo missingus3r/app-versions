@@ -11,8 +11,26 @@
     "scripts/release.mjs",
     "--misma"
   ],
-  "latest": "0.8.0",
+  "latest": "0.9.0",
   "versions": [
+    {
+      "version": "0.9.0",
+      "tag": "v0.9.0",
+      "commit": "1e7a172c98220e07ee3f3f67380f4ddbb653ec63",
+      "date": "2026-12-31T12:48:26Z",
+      "publishedFrom": "windows",
+      "changes": [
+        {
+          "es": "Librerías al día: reqwest, serde_json y tokio"
+        },
+        {
+          "es": "Pestaña Préstamos: cuotas en pesos, dólares o UI"
+        },
+        {
+          "es": "Arreglos al editar gastos: devoluciones y compras de una sola vez"
+        }
+      ]
+    },
     {
       "version": "0.8.0",
       "tag": "v0.8.0",
